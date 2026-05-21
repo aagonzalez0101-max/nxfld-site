@@ -126,7 +126,7 @@ const Home = () => {
 
         {/* Social icons — pinned right under navbar */}
         <div className="flex justify-center gap-4 sm:gap-6 flex-wrap py-4">
-          <a href="#" aria-label="Instagram" className="social-icon p-3 border border-[#c9a84c]/30 hover:border-[#c9a84c] hover:bg-[#c9a84c]/10 hover:scale-110 transition-all duration-300">
+          <a href="https://www.instagram.com/nxfldmedia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="social-icon p-3 border border-[#c9a84c]/30 hover:border-[#c9a84c] hover:bg-[#c9a84c]/10 hover:scale-110 transition-all duration-300">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" className="text-[#c9a84c]">
               <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" strokeWidth="1.8"/>
               <circle cx="12" cy="12" r="5" stroke="currentColor" strokeWidth="1.8"/>
@@ -134,7 +134,7 @@ const Home = () => {
             </svg>
           </a>
 
-          <a href="#" aria-label="TikTok" className="social-icon p-3 border border-[#c9a84c]/30 hover:border-[#c9a84c] hover:bg-[#c9a84c]/10 hover:scale-110 transition-all duration-300">
+          <a href="https://www.tiktok.com/@nxfld.media" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="social-icon p-3 border border-[#c9a84c]/30 hover:border-[#c9a84c] hover:bg-[#c9a84c]/10 hover:scale-110 transition-all duration-300">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" className="text-[#c9a84c]">
               <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
@@ -146,7 +146,7 @@ const Home = () => {
             </svg>
           </a>
 
-          <a href="#" aria-label="X" className="social-icon p-3 border border-[#c9a84c]/30 hover:border-[#c9a84c] hover:bg-[#c9a84c]/10 hover:scale-110 transition-all duration-300">
+          <a href="https://x.com/nxfldmedia" target="_blank" rel="noopener noreferrer" aria-label="X" className="social-icon p-3 border border-[#c9a84c]/30 hover:border-[#c9a84c] hover:bg-[#c9a84c]/10 hover:scale-110 transition-all duration-300">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" className="text-[#c9a84c]">
               <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
             </svg>
