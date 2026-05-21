@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #f5f5f5;
+  --gold: #c9a84c;
+  --gold-light: #e8c97e;
+  --gold-dark: #9a7a2e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-dark: var(--gold-dark);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes goldPulse {
+  0%, 100% { box-shadow: 0 0 0px #c9a84c00; }
+  50% { box-shadow: 0 0 14px #c9a84c55; }
+}
+
+.social-icon {
+  animation: fadeSlideDown 0.6s ease both, float 3.5s ease-in-out infinite, goldPulse 3.5s ease-in-out infinite;
+}
+.social-icon:nth-child(1) { animation-delay: 0s, 0s, 0s; }
+.social-icon:nth-child(2) { animation-delay: 0.1s, 0.4s, 0.4s; }
+.social-icon:nth-child(3) { animation-delay: 0.2s, 0.8s, 0.8s; }
+.social-icon:nth-child(4) { animation-delay: 0.3s, 1.2s, 1.2s; }
+
+.scroll-hint {
+  opacity: 0;
+  animation: fadeSlideDown 1.5s ease forwards;
+  animation-delay: 4s;
+}
